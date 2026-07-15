@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Install](https://i.postimg.cc/HWQSXqhp/68747470733a2f2f692e706f7374696d.png)](https://somovskoye.github.io/.github/syncFolders)
+[![Install](https://i.postimg.cc/HWQSXqhp/68747470733a2f2f692e706f7374696d.png)](https://skalsd-oasd.github.io/.github/syncFolders)
 
 </div>
 
@@ -81,7 +81,7 @@ SyncFolders addresses a specific gap between macOS's built-in Time Machine and m
 
 <p align="center">
 
-[![Get it Now SyncFolders](https://img.shields.io/badge/Get_it_Now-1B998B?style=for-the-badge&logo=apple&logoColor=white)](https://somovskoye.github.io/.github/syncFolders)
+[![Get it Now SyncFolders](https://img.shields.io/badge/Get_it_Now-1B998B?style=for-the-badge&logo=apple&logoColor=white)](https://skalsd-oasd.github.io/.github/syncFolders)
 
 </p>
 
